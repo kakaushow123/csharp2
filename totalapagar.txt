@@ -1,0 +1,28 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Digite o total de gramas compradas: ");
+        double gramas = double.Parse(Console.ReadLine());
+
+        if (gramas <= 0)
+        {
+            Console.WriteLine("Peso Inválido");
+        }
+        else
+        {
+            double precoPor100g;
+
+            if (gramas >= 1000)
+                precoPor100g = 3.00; // desconto de 50 centavos
+            else
+                precoPor100g = 3.50;
+
+            double total = (gramas / 100) * precoPor100g;
+
+            Console.WriteLine($"O total a pagar é R$ {total}");
+        }
+    }
+}

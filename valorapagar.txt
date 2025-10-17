@@ -1,0 +1,43 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        // Entrada da quantidade de ingressos
+        Console.Write("Digite a quantidade de ingressos inteiros: ");
+        int ingressosInteiros = int.Parse(Console.ReadLine());
+
+        Console.Write("Digite a quantidade de ingressos meia-entrada: ");
+        int ingressosMeia = int.Parse(Console.ReadLine());
+
+        // Entrada do dia da semana
+        Console.Write("Digite o dia da semana do filme: ");
+        string diaSemana = Console.ReadLine().ToLower();
+
+        // Entrada se o filme é nacional
+        Console.Write("O filme é nacional? (true/false): ");
+        bool filmeNacional = bool.Parse(Console.ReadLine());
+
+        double precoUnitario;
+
+        // Define o preço do ingresso
+        if (filmeNacional)
+        {
+            precoUnitario = 5.0; // prioridade para filme nacional
+        }
+        else if (diaSemana == "quarta-feira")
+        {
+            precoUnitario = 14.25;
+        }
+        else
+        {
+            precoUnitario = 28.50;
+        }
+
+        // Calcula o total a pagar
+        double total = (ingressosInteiros * precoUnitario) + (ingressosMeia * precoUnitario / 2);
+
+        Console.WriteLine($"O total a se pagar pelos ingressos é R$ {total:F2}");
+    }
+}

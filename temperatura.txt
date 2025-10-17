@@ -1,0 +1,28 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Avaliação da temperatura");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a temperatura: ");
+        double temp = double.Parse(Console.ReadLine());
+
+        string situacao;
+
+        if(temp >= 41)
+            situacao = "Hipertermia";
+        else if(temp >= 39.6)
+            situacao = "Febre Alta";
+        else if(temp >= 37.6)
+            situacao = "Febre";
+        else if(temp >= 36)
+            situacao = "Normal";
+        else
+            situacao = "Hipotermia";
+
+        Console.WriteLine($"A situação para sua temperatura é {situacao}");
+    }
+}

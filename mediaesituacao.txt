@@ -1,0 +1,36 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Média e situação do aluno");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a nota 1: ");
+        double n1 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a nota 2: ");
+        double n2 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a nota 3: ");
+        double n3 = double.Parse(Console.ReadLine());
+
+        double media = (n1 + n2 + n3) / 3;
+        string situacao;
+
+        if(media >= 8)
+            situacao = "Aprovado com Sucesso";
+        else if(media >= 6)
+            situacao = "Aprovado";
+        else if(media >= 3)
+            situacao = "Recuperação";
+        else if(media > 0)
+            situacao = "Reprovado";
+        else
+            situacao = "Desistente";
+
+        Console.WriteLine($"A média do aluno é {media:F1}");
+        Console.WriteLine($"Situação: {situacao}");
+    }
+}

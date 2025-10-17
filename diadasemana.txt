@@ -1,0 +1,27 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Dia da semana");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite o número do dia (0 a 6): ");
+        int dia = int.Parse(Console.ReadLine());
+
+        string nomeDia = dia switch
+        {
+            0 => "Domingo",
+            1 => "Segunda-feira",
+            2 => "Terça-feira",
+            3 => "Quarta-feira",
+            4 => "Quinta-feira",
+            5 => "Sexta-feira",
+            6 => "Sábado",
+            _ => "Dia da semana inválido"
+        };
+
+        Console.WriteLine(nomeDia);
+    }
+}

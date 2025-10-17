@@ -1,0 +1,32 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Mês por extenso");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite o número do mês (1 a 12): ");
+        int mes = int.Parse(Console.ReadLine());
+
+        string nomeMes = mes switch
+        {
+            1 => "Janeiro",
+            2 => "Fevereiro",
+            3 => "Março",
+            4 => "Abril",
+            5 => "Maio",
+            6 => "Junho",
+            7 => "Julho",
+            8 => "Agosto",
+            9 => "Setembro",
+            10 => "Outubro",
+            11 => "Novembro",
+            12 => "Dezembro",
+            _ => "Mês inválido"
+        };
+
+        Console.WriteLine(nomeMes);
+    }
+}

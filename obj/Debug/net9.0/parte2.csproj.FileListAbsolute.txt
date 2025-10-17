@@ -1,0 +1,14 @@
+C:\Users\ra52748689836\Desktop\parte2\bin\Debug\net9.0\parte2.exe
+C:\Users\ra52748689836\Desktop\parte2\bin\Debug\net9.0\parte2.deps.json
+C:\Users\ra52748689836\Desktop\parte2\bin\Debug\net9.0\parte2.runtimeconfig.json
+C:\Users\ra52748689836\Desktop\parte2\bin\Debug\net9.0\parte2.dll
+C:\Users\ra52748689836\Desktop\parte2\bin\Debug\net9.0\parte2.pdb
+C:\Users\ra52748689836\Desktop\parte2\obj\Debug\net9.0\parte2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ra52748689836\Desktop\parte2\obj\Debug\net9.0\parte2.AssemblyInfoInputs.cache
+C:\Users\ra52748689836\Desktop\parte2\obj\Debug\net9.0\parte2.AssemblyInfo.cs
+C:\Users\ra52748689836\Desktop\parte2\obj\Debug\net9.0\parte2.csproj.CoreCompileInputs.cache
+C:\Users\ra52748689836\Desktop\parte2\obj\Debug\net9.0\parte2.dll
+C:\Users\ra52748689836\Desktop\parte2\obj\Debug\net9.0\refint\parte2.dll
+C:\Users\ra52748689836\Desktop\parte2\obj\Debug\net9.0\parte2.pdb
+C:\Users\ra52748689836\Desktop\parte2\obj\Debug\net9.0\parte2.genruntimeconfig.cache
+C:\Users\ra52748689836\Desktop\parte2\obj\Debug\net9.0\ref\parte2.dll

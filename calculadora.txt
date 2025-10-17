@@ -1,0 +1,42 @@
+using System;
+
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Calculadora");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite o primeiro valor: ");
+        double v1 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite o segundo valor: ");
+        double v2 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a operação (Soma, Subtração, Multiplicação, Divisão, Resto da Divisão, Potência): ");
+        string operacao = Console.ReadLine();
+
+        double resultado;
+        switch(operacao.ToLower())
+        {
+            case "soma":
+                resultado = v1 + v2; break;
+            case "subtração":
+                resultado = v1 - v2; break;
+            case "multiplicação":
+                resultado = v1 * v2; break;
+            case "divisão":
+                resultado = v1 / v2; break;
+            case "resto da divisão":
+                resultado = v1 % v2; break;
+            case "potência":
+                resultado = Math.Pow(v1, v2); break;
+            default:
+                Console.WriteLine("Operação não suportada"); return;
+        }
+
+        Console.WriteLine("Resultado é " + resultado);
+    }
+}

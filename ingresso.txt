@@ -1,0 +1,33 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Compra de ingressos de cinema");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Quantidade de ingressos inteiros: ");
+        int inteiros = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Quantidade de ingressos meia: ");
+        int meias = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Dia da semana: ");
+        string dia = Console.ReadLine().ToLower();
+
+        Console.WriteLine("O filme é nacional? (true/false): ");
+        bool nacional = bool.Parse(Console.ReadLine());
+
+        double preco = 28.50;
+
+        if(nacional)
+            preco = 5.0;
+        else if(dia == "quarta-feira")
+            preco = 14.25;
+
+        double total = (inteiros + meias) * preco;
+
+        Console.WriteLine($"O total a se pagar pelos ingressos é R$ {total:F2}");
+    }
+}

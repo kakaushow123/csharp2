@@ -1,0 +1,23 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Pedestre");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a cor do semáforo: ");
+        string cor = Console.ReadLine().ToLower();
+
+        string acao;
+        if(cor == "vermelho")
+            acao = "Espere";
+        else if(cor == "verde")
+            acao = "Atravesse";
+        else
+            acao = "Farol inoperante";
+
+        Console.WriteLine(acao);
+    }
+}

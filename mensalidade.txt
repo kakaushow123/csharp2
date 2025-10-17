@@ -1,0 +1,38 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Mensalidade de aluno");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a sigla do curso (SI, ADS, CS, EC, ES): ");
+        string curso = Console.ReadLine().ToUpper();
+
+        Console.WriteLine("O aluno é isento? (true/false): ");
+        bool isento = bool.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite o desconto em %: ");
+        double desconto = double.Parse(Console.ReadLine());
+
+        double mensalidade = 0;
+
+        switch(curso)
+        {
+            case "SI": mensalidade = 550; break;
+            case "ADS": mensalidade = 750; break;
+            case "CS": mensalidade = 1150; break;
+            case "EC": mensalidade = 1300; break;
+            case "ES": mensalidade = 950; break;
+            default: Console.WriteLine("Curso inválido"); return;
+        }
+
+        if(isento)
+            mensalidade = 0;
+        else
+            mensalidade -= mensalidade * (desconto / 100);
+
+        Console.WriteLine($"{mensalidade:F2}");
+    }
+}

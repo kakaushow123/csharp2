@@ -1,0 +1,27 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Situação do orçamento familiar");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite o total de ganhos: ");
+        double ganhos = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite o total de gastos: ");
+        double gastos = double.Parse(Console.ReadLine());
+
+        string situacao;
+
+        if(gastos > ganhos)
+            situacao = "Cuidado, seu orçamento pode ficar comprometido!";
+        else if(ganhos - gastos >= 1000)
+            situacao = "Atenção, melhor conter os gastos!";
+        else
+            situacao = "Orçamento dentro do limite";
+
+        Console.WriteLine(situacao);
+    }
+}

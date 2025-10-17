@@ -1,0 +1,38 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Combinação de cores");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a primeira cor primária: ");
+        string cor1 = Console.ReadLine().ToLower();
+
+        Console.WriteLine("Digite a segunda cor primária: ");
+        string cor2 = Console.ReadLine().ToLower();
+
+        string resultado;
+
+        if((cor1 != "vermelho" && cor1 != "azul" && cor1 != "amarelo") || 
+           (cor2 != "vermelho" && cor2 != "azul" && cor2 != "amarelo"))
+        {
+            resultado = "Apenas cores primárias são aceitas";
+        }
+        else if(cor1 == cor2)
+        {
+            resultado = cor1.Substring(0,1).ToUpper() + cor1.Substring(1); // Capitaliza
+        }
+        else if((cor1 == "vermelho" && cor2 == "azul") || (cor1 == "azul" && cor2 == "vermelho"))
+            resultado = "Roxo";
+        else if((cor1 == "vermelho" && cor2 == "amarelo") || (cor1 == "amarelo" && cor2 == "vermelho"))
+            resultado = "Laranja";
+        else if((cor1 == "azul" && cor2 == "amarelo") || (cor1 == "amarelo" && cor2 == "azul"))
+            resultado = "Verde";
+        else
+            resultado = "Erro";
+
+        Console.WriteLine("A combinação das cores é: " + resultado);
+    }
+}

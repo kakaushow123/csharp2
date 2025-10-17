@@ -1,0 +1,30 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Situação do Candidato");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a nota do candidato: ");
+        double nota = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a nota de corte: ");
+        double corte = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a nota mínima para aprovação: ");
+        double minima = double.Parse(Console.ReadLine());
+
+        string situacao;
+
+        if(nota < corte)
+            situacao = "Candidato não passou";
+        else if(nota >= minima)
+            situacao = "Candidato aprovado";
+        else
+            situacao = "Candidato está na lista de espera";
+
+        Console.WriteLine(situacao);
+    }
+}
